@@ -1,11 +1,11 @@
+![Tin Suite: security, chaos testing and forensics for AI agents](https://github.com/tinspace/.github/raw/main/docs/media/tin-suite-hero.svg)
+
 # Tin Suite — Security, Chaos Testing & Forensics for AI Agents
 
 [![Tinplate MCP on Glama](https://glama.ai/mcp/connectors/dev.tinplate/edge-apis/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tinplate/edge-apis)
 [![TinTrace MCP on Glama](https://glama.ai/mcp/connectors/io.github.tinspace/tintrace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tinspace/tintrace)
 [![TinLab 100/100 Agent Ready](https://img.shields.io/badge/TinLab_Readiness-100%2F100_Agent_Ready-22c55e)](https://tinlab.dev/ratings)
 [![Tin Suite Hub](https://img.shields.io/badge/Tin_Suite-tinspace.dev-111827)](https://tinspace.dev)
-
-![Tin Suite — Prevent, Test, Investigate](https://github.com/tinspace/.github/raw/main/docs/media/tinsuite-loop-hero-1200x630.png)
 
 > **Prevent (`tinplate.dev`) -> Test (`tinlab.dev`) -> Investigate (`tintrace.dev`)**
 > Deterministic, zero-storage edge infrastructure for **MCP**, **A2A v1.0**, and **x402 v2** agents.
