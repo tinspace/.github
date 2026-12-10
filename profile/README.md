@@ -4,6 +4,8 @@
 
 [![Tinplate MCP on Glama](https://glama.ai/mcp/connectors/dev.tinplate/edge-apis/badges/score.svg)](https://glama.ai/mcp/connectors/dev.tinplate/edge-apis)
 [![TinTrace MCP on Glama](https://glama.ai/mcp/connectors/io.github.tinspace/tintrace/badges/score.svg)](https://glama.ai/mcp/connectors/io.github.tinspace/tintrace)
+[![GitHub Marketplace Actions](https://img.shields.io/badge/GitHub_Marketplace-3_Actions_Live-2ea44f?logo=github)](https://github.com/marketplace?query=tinspace)
+[![Plugin Directory](https://img.shields.io/badge/Plugin_Directory-Tinplate_%26_TinTrace-111827)](https://grok-build.directory/plugins/tinplate-ai-agent-security-guardrails)
 [![TinLab 100/100 Agent Ready](https://img.shields.io/badge/TinLab_Readiness-100%2F100_Agent_Ready-22c55e)](https://tinlab.dev/ratings)
 [![Tin Suite Hub](https://img.shields.io/badge/Tin_Suite-tinspace.dev-111827)](https://tinspace.dev)
 
